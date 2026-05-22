@@ -1,0 +1,31 @@
+venv/
+.env
+__pycache__/
+*.pyc
+data/
+*.db
+.chroma/
+
+# Biometric data - NEVER commit voice profiles or HF token
+security/profiles/*.npy
+security/.hf_token
+
+# Virtual environment (your env folder)
+cortex/
+
+# VS Code settings (optional, personal preference)
+.vscode/
+
+# Logs folder
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ChromaDB store
+memory/chroma_store/
+
+# SQLite temp files
+*.db-shm
+*.db-wal
