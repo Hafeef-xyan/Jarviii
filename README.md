@@ -1,7 +1,7 @@
 # JARVIS
 
 
-A fully autonomous, offline, voice-controlled, multimodal AI assistant — running entirely on local hardware with zero cloud dependency. Inspired by the fictional JARVIS from Iron Man.
+A fully autonomous, offline, voice-controlled, multimodal AI assistant — running entirely on local hardware with zero cloud dependency. Inspired by the fictional JARVIS.
 
 ---
 
